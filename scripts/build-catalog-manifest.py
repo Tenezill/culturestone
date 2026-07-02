@@ -27,7 +27,19 @@ SOURCES = [
     ("images_3", "stones_data3.xlsx"),
     ("images_4", "stones_data4.xlsx"),
     ("images_5", "stones_data5.xlsx"),
+    ("images_6", "stones_data6.xlsx"),
+    ("images_7", "stones_data7.xlsx"),
 ]
+
+# Client sheets sometimes give origin in Chinese — normalize to the English
+# spellings the rest of the catalogue uses.
+ORIGIN_MAP = {
+    "印度": "India",
+    "巴西": "Brazil",
+    "中国": "China",
+    "土耳其": "Turkey",
+    "意大利": "Italy",
+}
 
 # Header label (row 1) -> manifest key
 COLS = {
@@ -126,6 +138,11 @@ def main():
                     name = f"Pandora {m.group(1)}"
                 category = "Pandora Marble"
 
+            # Batches 6 & 7 are all Granite; one row (Hunan Sesame Black) has a
+            # blank Category cell — default it so we don't create an empty category.
+            if src in ("images_6", "images_7") and not category:
+                category = "Granite"
+
             folder_path = os.path.join(REPO_PARENT, src, folder)
             if not os.path.isdir(folder_path):
                 warnings.append(f"MISSING folder: {src}/{folder}")
@@ -151,7 +168,7 @@ def main():
                 "category": category,
                 "subhead": cell("subhead"),
                 "description": description,
-                "origin": cell("origin"),
+                "origin": ORIGIN_MAP.get(cell("origin"), cell("origin")),
                 "finish": cell("finish"),
                 "thickness": norm_thickness(cell("thickness")),
                 "applications": cell("applications"),

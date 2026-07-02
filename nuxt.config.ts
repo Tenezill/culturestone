@@ -60,6 +60,26 @@ export default defineNuxtConfig({
     cookie: {},
     cookieName: 'strapi_jwt',
   },
+  nitro: {
+    // Prerender the homepage (all four locales) at build time so first loads
+    // are served as static HTML from Netlify's CDN instead of hitting a cold
+    // SSR function. Netlify idles the function after ~15 min of no traffic, so
+    // the first request otherwise pays a 4–5 s cold start. The homepage's only
+    // dynamic data is 5 featured stones fetched by stable slug from Strapi —
+    // baked in at build; a redeploy refreshes them. Catalog pages are
+    // deliberately left as runtime SSR so newly published stones appear live
+    // without a rebuild.
+    prerender: {
+      crawlLinks: false,
+      // Don't fail the whole deploy if Strapi is briefly unreachable at build
+      // time — the homepage degrades gracefully to no featured images.
+      failOnError: false,
+      // Emit /de.html (served at /de) instead of /de/index.html, so Netlify
+      // doesn't 301 the slash-less canonical URLs to a trailing-slash variant.
+      autoSubfolderIndex: false,
+      routes: ['/', '/de', '/fr', '/es'],
+    },
+  },
   runtimeConfig: {
     public: {
       // Set NUXT_PUBLIC_SITE_URL in production (e.g. https://culturestone.eu).

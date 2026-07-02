@@ -1206,5 +1206,795 @@
       "gallery3.JPG",
       "gallery4.JPG"
     ]
+  },
+  {
+    "slug": "hunan-sesame-black",
+    "name": "Hunan Sesame Black",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Hunan Sesame Black Granite",
+    "description": "Hunan Sesame Black Granite is a durable natural stone widely used in architectural, municipal and infrastructure projects. It features a deep black background with fine speckled mineral grains, creating a stable and uniform appearance suitable for large-scale applications.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "80",
+    "sourceDir": "images_6/Hunan Sesame Black",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG",
+      "gallery2.JPG",
+      "gallery3.JPG"
+    ]
+  },
+  {
+    "slug": "platinum-white",
+    "name": "Platinum White",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Platinum White Granite",
+    "description": "White Platinum Granite is a durable natural stone known for its clean light background and fine crystalline structure. Its subtle mix of white, grey and black mineral grains creates a balanced and modern aesthetic suitable for a wide range of architectural applications.",
+    "origin": "China",
+    "finish": "Bush Hammered",
+    "thickness": "25mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "145",
+    "sourceDir": "images_6/Platinum White",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG",
+      "gallery2.JPG",
+      "gallery3.JPG",
+      "gallery4.JPG",
+      "gallery5.JPG",
+      "gallery6.JPG",
+      "gallery7.JPG",
+      "gallery8.JPG",
+      "gallery9.JPG",
+      "gallery10.JPG",
+      "gallery11.JPG",
+      "gallery12.JPG",
+      "gallery13.JPG",
+      "gallery14.JPG",
+      "gallery15.JPG",
+      "gallery16.JPG",
+      "gallery17.JPG",
+      "gallery18.JPG",
+      "gallery19.JPG",
+      "gallery20.JPG",
+      "gallery21.JPG"
+    ]
+  },
+  {
+    "slug": "butterfly-green",
+    "name": "Butterfly Green",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Butterfly Green Granite",
+    "description": "Butterfly Green Granite is a durable natural stone characterized by its deep green background and naturally scattered mineral patterns resembling butterfly-like movement. Its rich tone and dynamic texture make it a popular choice for both decorative and architectural applications.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "350",
+    "sourceDir": "images_6/Butterfly Green",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "angis",
+    "name": "Angis",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Angis Granite",
+    "description": "Angis Granite is a durable natural granite widely used in architectural, commercial and infrastructure projects. Featuring a consistent grey-toned background with fine to medium grain structure, it delivers excellent strength, stability and long-term weather resistance.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "280",
+    "sourceDir": "images_6/Angis",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "fantasia-red",
+    "name": "Fantasia Red",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Fantasia Red Granite",
+    "description": "Fantasia Red Granite is a durable natural stone featuring a rich red base combined with multiple mineral colors such as black, grey and white. Its complex crystalline structure creates a dynamic and artistic surface, making each slab visually unique.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "240",
+    "sourceDir": "images_6/Fantasia Red",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "red-diamond",
+    "name": "Red Diamond",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Red Diamond Granite",
+    "description": "Red Diamond Granite is a durable natural stone characterized by its rich red background and sparkling crystalline mineral structure. The presence of fine reflective minerals gives the surface a subtle “diamond-like” shimmer under light, making it highly attractive for decorative architectural applications.",
+    "origin": "India",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "360",
+    "sourceDir": "images_6/Red Diamond",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "brazilian-blue",
+    "name": "Brazilian Blue",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Brazilian Blue Granite",
+    "description": "Brazilian Blue Granite is a durable natural stone characterized by its elegant blue-grey background and fine crystalline structure. Quarried in Brazil, this premium granite is widely used in architectural and engineering projects due to its exceptional hardness, weather resistance and visual depth.",
+    "origin": "Brazil",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "360",
+    "sourceDir": "images_6/Brazilian Blue",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "coffee-pearl",
+    "name": "Coffee Pearl",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Coffee Pearl Granite",
+    "description": "Big Brown Pearl Granite is a durable natural stone featuring a rich coffee-brown background with fine crystalline speckled patterns resembling natural pearls. Its warm tone and stable structure make it a popular choice for both architectural and decorative applications.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "280",
+    "sourceDir": "images_6/Coffee Pearl",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "white-sesame",
+    "name": "White Sesame",
+    "alias": "White Hemp",
+    "category": "Granite",
+    "subhead": "White Sesame Granite",
+    "description": "White Sesame Granite is a durable natural stone widely used in construction, infrastructure and architectural projects. Characterized by its consistent light grey-white background and fine speckled grain structure, it offers excellent strength, stability and weather resistance.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "95",
+    "sourceDir": "images_6/White Sesame",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG",
+      "gallery2.JPG",
+      "gallery3.JPG",
+      "gallery4.JPG",
+      "gallery5.JPG",
+      "gallery6.JPG",
+      "gallery7.JPG",
+      "gallery8.JPG",
+      "gallery9.JPG"
+    ]
+  },
+  {
+    "slug": "pink-sesame",
+    "name": "Pink Sesame",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Pink Sesame Granite",
+    "description": "Pink Sesame Granite is a durable natural stone widely used in construction, landscaping and municipal engineering projects. It features a soft pink background with fine speckled mineral grains, creating a warm and stable visual appearance suitable for large-scale applications.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "140",
+    "sourceDir": "images_6/Pink Sesame",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "lotus-white",
+    "name": "Lotus White",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Lotus White Granite",
+    "description": "Lotus White Granite is a durable natural stone widely used in architectural, commercial and municipal construction projects. It features a soft white to light grey background with fine to medium speckled grains, offering a clean and stable visual appearance suitable for large-scale applications.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "95",
+    "sourceDir": "images_6/Lotus White",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "pomegranate-red",
+    "name": "Pomegranate Red",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Pomegranate Red Granite",
+    "description": "Pomegranate Red Granite is a durable natural stone characterized by its rich red to dark red background with evenly distributed mineral speckles. Its warm and bold color makes it highly suitable for decorative architectural applications.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "230",
+    "sourceDir": "images_7/Pomegranate Red",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "jinmao-blue",
+    "name": "Jinmao Blue",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Jinmao Blue Granite",
+    "description": "Jinmao Blue Granite is a durable natural stone characterized by its elegant blue-grey background and fine crystalline mineral distribution. Its cool tone and stable texture make it widely used in modern architectural and commercial projects.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "240",
+    "sourceDir": "images_7/Jinmao Blue",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "california-golden-sesame",
+    "name": "California Golden Sesame",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "California Golden Sesame Granite",
+    "description": "California Golden Granite is a durable natural stone characterized by its warm golden background and fine speckled mineral grains. Its stable color tone and uniform texture make it widely used in architectural and infrastructure applications.",
+    "origin": "Brazil",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "480",
+    "sourceDir": "images_7/California Golden Sesame",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "shimao-golden",
+    "name": "Shimao Golden",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Shimao Golden Granite",
+    "description": "Shimao Gold Granite is a durable natural stone characterized by its warm golden background with evenly distributed fine mineral speckles. Its stable coloration and classic appearance make it widely used in architectural and engineering projects.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "260",
+    "sourceDir": "images_7/Shimao Golden",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "royal-grey",
+    "name": "Royal Grey",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Royal Grey Granite",
+    "description": "Royal Grey Granite is a durable natural stone characterized by its elegant grey background and fine crystalline mineral distribution. Its balanced tone and stable texture make it highly suitable for both modern architectural design and large-scale engineering applications.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "480",
+    "sourceDir": "images_7/Royal Grey",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG",
+      "gallery2.JPG",
+      "gallery3.JPG",
+      "gallery4.JPG",
+      "gallery5.JPG"
+    ]
+  },
+  {
+    "slug": "blue-pearl",
+    "name": "Blue Pearl",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Blue Pearl Granite",
+    "description": "Blue Pearl Granite is a premium natural stone characterized by its deep blue-grey background and distinctive crystalline mineral reflections. The surface exhibits a unique “pearl-like” sparkle effect, making it highly desirable for luxury architectural and interior applications.",
+    "origin": "Brazil",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "360",
+    "sourceDir": "images_7/Blue Pearl",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "blue-diamond",
+    "name": "Blue Diamond",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Blue Diamond Granite",
+    "description": "Blue Diamond Granite is a durable natural stone characterized by its deep blue-grey background and prominent crystalline mineral structure. Its strong visual contrast and dense texture give it a bold and modern architectural appearance.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "280",
+    "sourceDir": "images_7/Blue Diamond",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "shandong-white-sesame",
+    "name": "Shandong White Sesame",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Shandong White Sesame Granite",
+    "description": "Shandong White Sesame Granite is a durable natural stone characterized by its light white to grey background with evenly distributed black speckles. Its uniform texture and excellent stability make it one of the most widely used granite materials in construction engineering.",
+    "origin": "China",
+    "finish": "Bush Hammered",
+    "thickness": "25mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "110",
+    "sourceDir": "images_7/Shandong White Sesame",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "small-white-flower",
+    "name": "Small White Flower",
+    "alias": "Fine Speckled White",
+    "category": "Granite",
+    "subhead": "Small White Flower Granite",
+    "description": "Small White Flower Granite is a durable natural stone characterized by its light white to grey background with extremely fine mineral speckles. Its soft and uniform appearance makes it highly suitable for modern architectural and engineering applications.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "95",
+    "sourceDir": "images_7/Small White Flower",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "shrimp-red",
+    "name": "Shrimp Red",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Shrimp Red Granite",
+    "description": "Shrimp Red Granite is a durable natural stone characterized by its light red to pinkish background with evenly distributed fine mineral speckles. Its soft warm tone makes it widely used in architectural and landscape applications.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "130",
+    "sourceDir": "images_7/Shrimp Red",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG",
+      "gallery2.JPG",
+      "gallery3.JPG"
+    ]
+  },
+  {
+    "slug": "new-quarry-fuding-black",
+    "name": "New Quarry Fuding Black",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "New Quarry Fuding Black Granite",
+    "description": "New Quarry Fuding Black Granite is a premium natural stone sourced from newly developed quarry sections within the Fuding black granite region. It features an extremely uniform deep black color with fine-grained or nearly invisible crystalline structure.",
+    "origin": "China",
+    "finish": "Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "95",
+    "sourceDir": "images_7/New Quarry Fuding Black",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "mongolia-sesame-black",
+    "name": "Mongolia Sesame Black",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Mongolia Sesame Black Granite",
+    "description": "Mongolia Sesame Black Granite is a durable natural stone characterized by its deep black background with evenly distributed fine mineral speckles. Its stable structure and uniform appearance make it a widely used material in architectural and engineering applications.",
+    "origin": "China",
+    "finish": "Bush Hammered",
+    "thickness": "25mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "105",
+    "sourceDir": "images_7/Mongolia Sesame Black",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG",
+      "gallery2.JPG",
+      "gallery3.JPG"
+    ]
+  },
+  {
+    "slug": "golden-diamond",
+    "name": "Golden Diamond",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Golden Diamond Granite",
+    "description": "Golden Diamond Granite is a durable natural stone characterized by its rich golden background and sparkling crystalline mineral structure. The reflective mineral content gives the surface a subtle shimmering effect, enhancing its decorative value in architectural applications.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "140",
+    "sourceDir": "images_7/Golden Diamond",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "golden-sesame",
+    "name": "Golden Sesame",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Golden Sesame Granite",
+    "description": "Golden Sesame Granite is a durable natural stone widely used in architectural, commercial and municipal construction projects. It features a warm golden-yellow background with fine speckled mineral grains, creating a stable and visually soft appearance suitable for large-scale applications.",
+    "origin": "China",
+    "finish": "Bush Hammered",
+    "thickness": "25mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "130",
+    "sourceDir": "images_7/Golden Sesame",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG",
+      "gallery2.JPG",
+      "gallery3.JPG",
+      "gallery4.JPG",
+      "gallery5.JPG",
+      "gallery6.JPG",
+      "gallery7.JPG"
+    ]
+  },
+  {
+    "slug": "xixiang-black",
+    "name": "Xixiang Black",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Xixiang Black Granite",
+    "description": "Xixiang Black Granite is a durable natural stone characterized by its deep black and uniform appearance with minimal variation. Its clean and stable visual effect makes it a preferred material for modern architectural and engineering applications.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "125",
+    "sourceDir": "images_7/Xixiang Black",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG",
+      "gallery2.JPG",
+      "gallery3.JPG"
+    ]
+  },
+  {
+    "slug": "old-quarry-sesame-black",
+    "name": "Old Quarry Sesame Black",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Old Quarry Sesame Black Granite",
+    "description": "Old Quarry Sesame Black Granite is a premium natural stone known for its exceptional color stability and uniform fine-grain structure. Its deep black background with evenly distributed speckled minerals makes it ideal for large-scale architectural and engineering applications.",
+    "origin": "China",
+    "finish": "Bush Hammered",
+    "thickness": "25mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "130",
+    "sourceDir": "images_7/Old Quarry Sesame Black",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG",
+      "gallery2.JPG",
+      "gallery3.JPG",
+      "gallery4.JPG",
+      "gallery5.JPG",
+      "gallery6.JPG",
+      "gallery7.JPG",
+      "gallery8.JPG",
+      "gallery9.JPG",
+      "gallery10.JPG",
+      "gallery11.JPG"
+    ]
+  },
+  {
+    "slug": "mongolia-black",
+    "name": "Mongolia Black",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Mongolia Black Granite",
+    "description": "Mongolia Black Granite is a high-density natural stone known for its deep black color and uniform texture. Its clean, solid appearance makes it highly suitable for modern architectural and engineering applications.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "170",
+    "sourceDir": "images_7/Mongolia Black",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "starry-sky",
+    "name": "Starry Sky",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Starry Sky Granite",
+    "description": "Starry Sky Granite is a premium natural stone characterized by its deep black background and dense crystalline mineral reflections. The surface produces a distinctive star-like sparkle effect under light, making it highly desirable for luxury architectural and interior applications.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "110",
+    "sourceDir": "images_7/Starry Sky",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "wave-sand",
+    "name": "Wave Sand",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Wave Sand Granite",
+    "description": "Wave Sand Granite is a durable natural stone characterized by its warm beige to sandy tones with fine speckled mineral grains. Its soft and natural appearance makes it highly suitable for architectural and landscape applications.",
+    "origin": "China",
+    "finish": "Polished/Flamed/Bush Hammered",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "160",
+    "sourceDir": "images_7/Wave Sand",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG",
+      "gallery2.JPG",
+      "gallery3.JPG",
+      "gallery4.JPG",
+      "gallery5.JPG"
+    ]
+  },
+  {
+    "slug": "wave-white",
+    "name": "Wave White",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Wave White Granite",
+    "description": "Wave White Granite is a durable natural stone characterized by its white to light grey background with flowing grey wave-like patterns. Its clean and modern appearance makes it highly suitable for contemporary architectural and interior design projects.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "160",
+    "sourceDir": "images_7/Wave White",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "general-red",
+    "name": "General Red",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "General Red Granite",
+    "description": "General Red Granite is a durable natural stone characterized by its deep red background and evenly distributed mineral grains. Its strong visual weight and stable structure make it widely used in architectural, municipal and infrastructure projects.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "160",
+    "sourceDir": "images_7/General Red",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG",
+      "gallery2.JPG",
+      "gallery3.JPG"
+    ]
+  },
+  {
+    "slug": "rice-grain-grey",
+    "name": "Rice Grain Grey",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Rice Grain Grey Granite",
+    "description": "Rice Grain Grey Granite is a durable natural stone characterized by its light to medium grey background with fine, rice-sized mineral speckles. Its uniform texture and neutral tone make it a widely used material in modern architecture.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "145",
+    "sourceDir": "images_7/Rice Grain Grey",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "tianshan-red",
+    "name": "Tianshan Red",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Tianshan Red Granite",
+    "description": "Tianshan Red Granite is a durable natural stone characterized by its deep red to reddish-brown background with evenly distributed mineral speckles. Its strong and stable appearance makes it widely used in architectural and engineering projects.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "170",
+    "sourceDir": "images_7/Tianshan Red",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "kalamayli-gold",
+    "name": "Kalamayli Gold",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Kalamayli Gold Granite",
+    "description": "Kalamayli Gold Granite is a durable natural stone characterized by its warm golden background and fine speckled mineral grains. Its stable color and uniform texture make it widely used in architectural and infrastructure applications.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "25mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "210",
+    "sourceDir": "images_7/Kalamayli Gold",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG",
+      "gallery2.JPG",
+      "gallery3.JPG",
+      "gallery4.JPG",
+      "gallery5.JPG"
+    ]
+  },
+  {
+    "slug": "frost-tree-pattern",
+    "name": "Frost Tree Pattern",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Frost Tree Pattern Granite",
+    "description": "Frost Tree Pattern Granite is a decorative natural stone characterized by its unique tree-like and frost-like mineral patterns on a light grey background. Each slab presents distinct natural formations, giving it a strong artistic and visual identity.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "450",
+    "sourceDir": "images_7/Frost Tree Pattern",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "panxi-orchid",
+    "name": "Panxi Orchid",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Panxi Orchid Granite",
+    "description": "Panxi Orchid Granite is a durable natural stone characterized by its cool green-grey to blue-grey background with fine mineral speckles. Its subtle and elegant tone makes it suitable for modern architectural and landscape applications.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "230",
+    "sourceDir": "images_7/Panxi Orchid",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "xinjiang-red",
+    "name": "Xinjiang Red",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Xinjiang Red Granite",
+    "description": "Xinjiang Red Granite is a durable natural stone characterized by its deep red to reddish-brown background with evenly distributed mineral speckles. Its strong earthy tone makes it widely used in architectural and engineering applications.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "160",
+    "sourceDir": "images_7/Xinjiang Red",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG",
+      "gallery2.JPG",
+      "gallery3.JPG",
+      "gallery4.JPG",
+      "gallery5.JPG"
+    ]
+  },
+  {
+    "slug": "white-platinum",
+    "name": "White Platinum",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "White Platinum Granite",
+    "description": "White Platinum Granite is a durable natural stone characterized by its clean white to light grey background with evenly distributed black mineral speckles. Its neutral tone and stable texture make it highly suitable for modern architectural applications.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "260",
+    "sourceDir": "images_7/White Platinum",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
+  },
+  {
+    "slug": "jiangxi-sesame-black",
+    "name": "Jiangxi Sesame Black",
+    "alias": "",
+    "category": "Granite",
+    "subhead": "Jiangxi Sesame Black Granite",
+    "description": "Jiangxi Sesame Black Granite is a durable natural stone featuring a deep black background with fine speckled mineral grains. Its uniform appearance and strong structural performance make it widely used in architectural and infrastructure projects.",
+    "origin": "China",
+    "finish": "Polished/Flamed",
+    "thickness": "18mm",
+    "applications": "Outdoor flooring and wall cladding",
+    "price": "95",
+    "sourceDir": "images_7/Jiangxi Sesame Black",
+    "hero": "hero.JPG",
+    "gallery": [
+      "gallery1.JPG"
+    ]
   }
 ]
