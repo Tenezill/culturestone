@@ -26,6 +26,6 @@
   },
   "devDependencies": {
     "@nuxtjs/google-fonts": "^3.2.0",
-    "concurrently": "^9.2.1"
+    "concurrently": "^10.1.0"
   }
 }
